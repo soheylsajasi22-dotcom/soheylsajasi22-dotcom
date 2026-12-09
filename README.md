@@ -120,10 +120,14 @@ Order‑taking bots, a bridge for remote control, and a set of prompt‑engineer
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=soheylsajasi22-dotcom&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soheylsajasi22-dotcom&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="languages" />
+[![Public repos](https://img.shields.io/github/repo-count/soheylsajasi22-dotcom?style=flat-square&label=repos&color=2F81F7)](https://github.com/soheylsajasi22-dotcom?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/soheylsajasi22-dotcom?style=flat-square&color=2F81F7)](https://github.com/soheylsajasi22-dotcom)
+[![Last commit](https://img.shields.io/github/last-commit/soheylsajasi22-dotcom/ESP32-Projects?style=flat-square&label=last%20commit&color=2F81F7)](https://github.com/soheylsajasi22-dotcom/ESP32-Projects)
 
 </div>
+
+> **Currently building:** the next firmware revision of the window controller, and a
+> safety‑review pass over the relay interlock logic.
 
 ---
 
